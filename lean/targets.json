@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-191118-473E-ConnellyQProductSmallFactorNecessity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $r\\ge 2$ and $1\\le k\\le 3$ be integers, and let $a_1,\\ldots,a_k,b$ be positive integers. Suppose the polynomial $P(q)=[a_1]_q\\cdots[a_k]_q[b]_{q^r}$ has a weakly unimodal coefficient sequence.\n\nProve that $r\\mid a_i$ for some $1\\le i\\le k$, or that\n\n$$b\\le 1+\\sum_{i=1}^k\\left\\lfloor\\frac{a_i}{r}\\right\\rfloor.$$",
+          "title": "Necessity for at Most Three Ordinary q-Integer Factors in the Connelly–Ito–Martinez–Shevchenko–Yang Conjecture 5.4",
+          "value": "For products with at most three ordinary q-integer factors, weak unimodality forces an arithmetic bound on the length of the factor evaluated at $q^r$ whenever no ordinary length is divisible by $r$."
+        },
+        "zh": {
+          "statement": "设整数 $r\\ge 2$、$1\\le k\\le 3$，且 $a_1,\\ldots,a_k,b$ 均为正整数。假设多项式 $P(q)=[a_1]_q\\cdots[a_k]_q[b]_{q^r}$ 的系数序列弱单峰。\n\n证明存在 $1\\le i\\le k$ 使得 $r\\mid a_i$，或者有\n\n$$b\\le 1+\\sum_{i=1}^k\\left\\lfloor\\frac{a_i}{r}\\right\\rfloor.$$",
+          "title": "Connelly、Ito、Martinez、Shevchenko 与 Yang 猜想 5.4 在至多三个普通 q-整数因子时的必要性",
+          "value": "当普通 q-整数因子至多有三个，且其长度均不被 $r$ 整除时，弱单峰性对代入 $q^r$ 的因子长度给出一个算术上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Brendan B. Connelly",
+          "Ezekiel Ito",
+          "Thomas C. Martinez",
+          "Olha Shevchenko",
+          "Kacey Yang"
+        ],
+        "locator": "§5.2, p. 14, Conjecture 5.4, final sentence restricted to 1 ≤ k ≤ 3. Corollary 4.3 on p. 10 specifies the existential divisibility condition.",
+        "path": "README.md",
+        "prior_credit": "Connelly, Ito, Martinez, Shevchenko, and Yang prove the one-factor case in Proposition 5.3 and the two-factor case at r = 2 in Proposition 4.5. The cited TrureTuring Lean declaration proves necessity throughout 1 ≤ k ≤ 3 and r ≥ 2.",
+        "revision": "3427ba00988232c92b4b6a0a09c41e4df02c44bb",
+        "sha256": "c0202085484db6b9e040b316973460f617d521d2a07bc7c2b1ae9053c8531a7d"
+      },
+      "state": "preparing",
+      "target_digest": "e60da1e1e9e5b865c208e41914b30afb02267ed04a94cc14b4dfc397c0af6ddd"
+    }
+  }
 }
