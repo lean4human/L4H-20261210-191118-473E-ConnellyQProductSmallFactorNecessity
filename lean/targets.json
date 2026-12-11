@@ -24,6 +24,30 @@
           "value": "当普通 q-整数因子至多有三个，且其长度均不被 $r$ 整除时，弱单峰性对代入 $q^r$ 的因子长度给出一个算术上界。"
         }
       },
+      "review": {
+        "boundary_cases": "The target includes k=1 and k=3, r=2, lengths equal to one, equality in the floor bound, plateau peaks and degree-zero products. Missing internal coefficients and the zero tail are retained by Polynomial.coeff.",
+        "correspondence": {
+          "conclusion": "Weak unimodality implies that r divides at least one ordinary length or that b is at most 1 plus the sum of the natural quotients a i / r.",
+          "correspondence": "The frozen English statement and assumptions coincide with the decoded publication request. The Chinese translation contains the same formula multiset and equivalent prose. The target definitions and implications match all mathematical clauses.",
+          "definitions": "Page 1 defines [n]_q as the finite geometric polynomial and unimodality by weak coefficient inequalities. Replacing q by q^r gives the stride polynomial, and multiplication over Fin k gives the required product.",
+          "hypotheses": "Every stride r≥2, every factor count 1≤k≤3, every positive ordinary length and positive stride length, and weak unimodality of the specified product are retained.",
+          "reviewer": "site-review-dViR6mX7UQDNaQ0bw-oHmrP89Joz8Zdhc747fORqJ5M",
+          "scope": "The selected k≤3 alternative of the necessity sentence is independently expressible and open in the source beyond its partial results. The general sufficiency and r≤3 necessity alternative have separate coordinates in the same conjecture.",
+          "source_statement": "Conjecture 5.4, §5.2, p. 14 of arXiv:2605.12822v1, specifically its final sentence restricted to the explicit k≤3 alternative. The preceding sentence supplies the condition, and Corollary 4.3 on p. 10 clarifies its existential divisibility wording."
+        },
+        "dependencies": "Mathlib supplies polynomial coefficients, finite sums and products, natural division and divisibility. The target definitions are self-contained. The cited fixed upstream theorem uses definitionally identical polynomials, unimodality and necessaryCondition.",
+        "domains": "All discrete quantities are represented by ℕ, restricted as in the source, and Fin k bijectively labels the k ordinary factors. The polynomial ring has natural coefficients and therefore includes all nonnegative coefficients of the geometric products.",
+        "evidence": {
+          "audit_sha256": "aa163ebdb14c2b96619a989c0c2692a81d700b90c4e6ca03be09b4e9245d9882",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8486b56b55f7aa1337fba51f5c8fc61e13fe5d5219c0c5a801ac07c9ed27da16"
+        },
+        "nonvacuity": "For each allowed r and k, taking b=1 and every a i=1 gives the constant polynomial one with peak zero. Its floor-sum bound holds and the hypotheses are simultaneously satisfied.",
+        "preparer": "site-publication-3427ba00988232c92b4b6a0a09c41e4df02c44bb",
+        "reviewer": "site-review-dViR6mX7UQDNaQ0bw-oHmrP89Joz8Zdhc747fORqJ5M",
+        "source_sha256": "c0202085484db6b9e040b316973460f617d521d2a07bc7c2b1ae9053c8531a7d",
+        "target_digest": "e60da1e1e9e5b865c208e41914b30afb02267ed04a94cc14b4dfc397c0af6ddd"
+      },
       "source": {
         "authors": [
           "Brendan B. Connelly",
@@ -38,7 +62,7 @@
         "revision": "3427ba00988232c92b4b6a0a09c41e4df02c44bb",
         "sha256": "c0202085484db6b9e040b316973460f617d521d2a07bc7c2b1ae9053c8531a7d"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "e60da1e1e9e5b865c208e41914b30afb02267ed04a94cc14b4dfc397c0af6ddd"
     }
   }

@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Both k endpoints 1 and 3 are included, as are r=2 and any length equal to one. Zero factor counts and zero lengths are excluded by the source.",
+      "clause": "parameters",
+      "conclusion": "For every admissible tuple the target asks for the necessity implication, so the conclusion remains uniform throughout the permitted factor-count range.",
+      "definitions": "Natural numbers with lower bounds represent exactly the positive integers in the manuscript. Fin k reindexes 1 through k by 0 through k−1.",
+      "dependencies": "The domain uses only natural numbers and Fin indexing from Mathlib. Positivity and all lower and upper bounds appear in the frozen target.",
+      "hypotheses": "The explicit inequalities require r at least two, 1 ≤ k ≤ 3, every a i at least one and b at least one, as in the selected branch of the conjecture.",
+      "nonvacuity": "For any r≥2 and k in 1 through 3, taking a i=1 and b=1 gives the constant polynomial one, an admissible unimodal instance.",
+      "quantifiers": "All r and k and all families of lengths a and stride lengths b are universally quantified, with Fin k indexing exactly k ordinary factors.",
+      "scope_and_credit": "Page 14 Connelly et al. Conjecture 5.4 gives the disjunction k≤3 or r≤3. The manuscript selects the independently stated k≤3 branch and credits all five authors.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Lengths equal to one give identity factors and all exponents are natural, so the formulas include b=1 and a i=1 without exceptions.",
+      "clause": "product",
+      "conclusion": "The polynomial passed to unimodality is the product of all k ordinary geometric polynomials and the single stride geometric polynomial.",
+      "definitions": "The ordinary polynomial is the finite sum of X^j and the stride polynomial is the finite sum of X^(r*j). Their product has exactly the manuscript factors.",
+      "dependencies": "The frozen definitions use finite sums and products of polynomials over ℕ. They unfold to the same expressions as upstream qInteger, qStride and qProduct.",
+      "hypotheses": "The positivity of all lengths makes each factor nonzero with constant coefficient one. The stride satisfies r≥2, ensuring exponents have the intended spacing.",
+      "nonvacuity": "All lengths one gives a product equal to one, so the permitted polynomial family contains genuine members including constant degree zero.",
+      "quantifiers": "The sums range over all j from zero to the given length minus one. The indexed product ranges over every member of Fin k, with no ordering restriction.",
+      "scope_and_credit": "Page 1 defines [n]_q and page 14 specifies the product [a_1]_q … [a_k]_q [b]_(q^r). These are exactly the objects of the Connelly et al. conjecture.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A peak at zero or at the degree is allowed. Equal coefficients are allowed on either side, and a degree-zero polynomial satisfies the conditions.",
+      "clause": "unimodality",
+      "conclusion": "The definition gives weak unimodality. A finite peak extends to a valid natural-index peak with a zero tail, and a natural-index peak can be truncated to min(m,D).",
+      "definitions": "Weak increase up to m and weak decrease thereafter express the finite coefficient chain. Polynomial.coeff includes internal zeros and extends by zero beyond the degree.",
+      "dependencies": "Only Mathlib polynomial coefficient access and natural order are used. Nonnegative coefficients and the zero tail justify equivalence with the finite chain.",
+      "hypotheses": "Each factor has positive length and nonnegative coefficients. The product is nonzero, and its finite coefficient sequence has a well-defined degree D.",
+      "nonvacuity": "When all lengths equal one, coefficient zero is one and every higher coefficient is zero, so m=0 is a witness to the unimodality hypothesis.",
+      "quantifiers": "The peak is existentially quantified over m : ℕ and each coefficient index i is universally quantified in the two adjacent-inequality conditions.",
+      "scope_and_credit": "Page 1 explicitly displays the weak ascending and descending coefficient inequalities. Section 5.2 applies the same unimodality notion to q-integer products.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality is allowed in the floor bound. The divisible branch also covers lengths that are multiples of r even when the inequality fails.",
+      "clause": "implication",
+      "conclusion": "The implication goes from weak unimodality to existence of a divisible ordinary length or b≤1 plus the floor sum, exactly the necessity direction.",
+      "definitions": "Natural divisibility represents r dividing a i, and with positive r the quotient a i / r is floor(a_i/r). The sum is over exactly k lengths.",
+      "dependencies": "The arithmetic conclusion unfolds identically to upstream necessaryCondition at lines 54–56, with result at lines 404–428 accepting precisely the frozen hypotheses.",
+      "hypotheses": "The conditional includes r≥2, 1≤k≤3 and positive lengths, followed by unimodality of the specified product as its hypothesis.",
+      "nonvacuity": "The product with all lengths equal one is unimodal and satisfies the bound at b=1. The divisibility branch is realized by choosing a length equal to r and b=1.",
+      "quantifiers": "After universal parameters, unimodality implies a disjunction. The first branch existentially quantifies a single i in Fin k, and the second sums over every such i.",
+      "scope_and_credit": "Conjecture 5.4 on page 14 states necessity when k≤3 or r≤3. Corollary 4.3 uses the existential phrase for some. Propositions 5.3 and 4.5 cover only parts of this selected range, and the fixed Trureturing result supplies the full branch.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8486b56b55f7aa1337fba51f5c8fc61e13fe5d5219c0c5a801ac07c9ed27da16",
+  "repository": "lean4human/L4H-20261210-191118-473E-ConnellyQProductSmallFactorNecessity",
+  "reviewer_operation": "site-review-dViR6mX7UQDNaQ0bw-oHmrP89Joz8Zdhc747fORqJ5M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript selects the explicitly stated factor-count necessity branch of Connelly et al. Conjecture 5.4 at page 14. Its domains, geometric factors, product, weak unimodality, existential divisibility, floor-sum inequality and implication direction are each accounted for by the four anchored clauses. Page 1 gives the definitions and Corollary 4.3 confirms the existential reading. The original paper treats only the one-factor and two-factor stride-two cases, so the selected target was conjectural in the fixed source. The supplied fixed Trureturing declaration has exactly the same universal statement after unfolding its definitions.",
+  "source_digest": "c0202085484db6b9e040b316973460f617d521d2a07bc7c2b1ae9053c8531a7d",
+  "target_id": "proposition"
+}
